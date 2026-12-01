@@ -33,6 +33,6 @@ The archive sources are:
 
 ## Coverage gaps
 
-Official Volume VIII is not included in this archive rebuild. Its chapters retain earlier corpus records. Session laws, regulations and reconstructed amendment histories are not included. Earlier corpus Code records use 2025-10-20 and the codified Constitution uses 2024-12-09; these historical labels are edition or production dates and do not establish commencement dates.
+Official Volume VIII is not included in this archive rebuild. Its chapters retain earlier corpus records. Since 2026-11-30 it also holds session laws (`session-laws/`), the Iowa Administrative Code (`administrative-code/`) and Administrative Bulletin (`register/`); reconstructed amendment histories are not included. Earlier corpus Code records use 2025-10-20 and the codified Constitution uses 2024-12-09; these historical labels are edition or production dates and do not establish commencement dates.
 
 Statutory text is credited to the Iowa Legislative Services Agency; Internet Archive is credited for preserving the cited official publications.
